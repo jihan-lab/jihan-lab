@@ -18,8 +18,9 @@
 |---|---|---|
 | [Realtime Chat](https://github.com/jihan-lab/realtime-chat) | Full-stack real-time chat: rooms, presence, typing indicators, JWT auth over HTTP & WebSocket, e2e tests, Docker & CI | NestJS · Socket.IO · Prisma · PostgreSQL · Next.js 15 |
 | [MyDoctor](https://github.com/jihan-lab/MyDoctor) | Doctor consultation mobile app: doctor & hospital listing, real-time chat, profiles | React Native · Firebase · Redux |
-| [KitabBiru](https://github.com/jihan-lab/KitabBiru) | E-learning mobile app: modules, quizzes and real-time chat with mentors | React Native · Firebase |
+| [KitabBiru](https://github.com/jihan-lab/KitabBiru) | E-learning mobile app: Firebase auth & profiles, learning module / quiz / mentor chat screens | React Native · Firebase |
 | [Mine Web Store](https://github.com/jihan-lab/mine) | E-commerce with Midtrans payment gateway and Sentry monitoring | Laravel · MySQL |
+| [Go REST API](https://github.com/jihan-lab/go-rest-api) | Car inventory API: layered architecture, PostgreSQL, validation, pagination, graceful shutdown, tests & CI | Go · Gin · pgx · PostgreSQL |
 | [Auth Multirole](https://github.com/jihan-lab/auth-multirole) | Session auth with role-based access control (admin/user) | Express · React · Redux Toolkit · MySQL |
 
 ### 📫 Contact
