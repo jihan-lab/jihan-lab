@@ -16,7 +16,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [Realtime Chat API](https://github.com/jihan-lab/realtime-chat-api) · [Web](https://github.com/jihan-lab/realtime-chat-web) | Real-time chat with JWT auth, WebSocket gateway and Prisma migrations | NestJS · Socket.IO · Prisma · PostgreSQL · Next.js 14 |
+| [Realtime Chat](https://github.com/jihan-lab/realtime-chat) | Full-stack real-time chat: rooms, presence, typing indicators, JWT auth over HTTP & WebSocket, e2e tests, Docker & CI | NestJS · Socket.IO · Prisma · PostgreSQL · Next.js 15 |
 | [MyDoctor](https://github.com/jihan-lab/MyDoctor) | Doctor consultation mobile app: doctor & hospital listing, real-time chat, profiles | React Native · Firebase · Redux |
 | [KitabBiru](https://github.com/jihan-lab/KitabBiru) | E-learning mobile app: modules, quizzes and real-time chat with mentors | React Native · Firebase |
 | [Mine Web Store](https://github.com/jihan-lab/mine) | E-commerce with Midtrans payment gateway and Sentry monitoring | Laravel · MySQL |
