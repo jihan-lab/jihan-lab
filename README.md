@@ -26,6 +26,17 @@
 
 `Next.js 16` `React 19` `TypeScript` `Tailwind v4` `NestJS` `PostgreSQL` `Prisma` `Redis` `MinIO` `ffmpeg` `HLS` `WebRTC` `Socket.IO` `Playwright`
 
+**[Pariwarta](https://pariwarta.com)**: a citizen-journalism news platform for Indonesia where every submitted story passes through an AI verification pipeline (the "Trust Engine") before it is published. We built it from zero as a small team, and **I built the full-stack web app**: frontend, API, data model and the AI pipeline.
+
+- **AI verification pipeline:** each submission is scored by an LLM (via OpenRouter) blended 70/30 with a rule-based heuristic, then routed to auto-publish, community review, editor review or rejection. If the LLM fails, it falls back to rules and **never auto-publishes**, and the path taken is recorded so editors can re-verify
+- **Reputation system:** Bayesian-smoothed author trust scores, recomputed atomically in a single MongoDB aggregation update (no read-modify-write races), plus idempotent badge awards
+- **Public-official accountability:** sentiment tracking per official (Indonesian rule-based analyser with negation handling + LLM), anti-brigading comment filters, a right-of-reply feature, and a conservative promise-fulfilment index
+- **LLM cost control:** responses cached by a content + model + prompt-version hash, so editing a prompt invalidates exactly what it should
+- **Production concerns:** NextAuth v5 (credentials + Google) with an Edge-safe middleware split, role-based admin/editor workspace, Redis rate limiting and 24h view de-duplication with bot filtering, XSS-sanitised rich-text editor, S3-compatible uploads, ad slots with impression/click tracking, and graceful degradation when optional services are missing
+- **Product breadth:** news map (Leaflet), live feed, comments & votes, notifications, email verification & password reset, editorial guidelines and corrections pages, Vitest unit tests, Docker deployment
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind v4` `MongoDB` `Mongoose` `NextAuth` `Redis` `S3 / MinIO` `LLM (OpenRouter)` `TipTap` `Leaflet` `Vitest` `Docker`
+
 ### 🚀 Open-source projects
 
 | Project | Description | Stack |
