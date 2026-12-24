@@ -6,13 +6,27 @@
 
 ### 🛠 Tech Stack
 
-**Frontend:** React · Next.js · TypeScript · Tailwind CSS · Redux Toolkit
-**Backend:** Node.js · NestJS · Express · Go (Gin) · Laravel
-**Mobile:** React Native · Firebase
-**Data & Realtime:** PostgreSQL · MySQL · Prisma · Sequelize · Socket.IO
-**Auth:** JWT (access + refresh) · session auth · role-based access control
+**Frontend:** React · Next.js · TypeScript · Tailwind CSS · Redux Toolkit<br>
+**Backend:** Node.js · NestJS · Express · Go (Gin) · Laravel<br>
+**Data & Infra:** PostgreSQL · MySQL · Prisma · Redis · MinIO (S3) · Docker<br>
+**Realtime & Media:** Socket.IO · WebRTC / RTMP live streaming · ffmpeg · HLS<br>
+**Mobile:** React Native · Firebase<br>
+**Auth & Security:** JWT with refresh-token rotation · httpOnly-cookie BFF · RBAC · signed media URLs
 
-### 🚀 Featured Projects
+### 🎬 Products I've built
+
+**[LahTube](https://lahtube.com)**: a video platform for Indonesian audiences with a vertical feed, live streaming, creator tools and a coin-based paid-content economy. We built it from zero as a team of three. **I own the web frontend and the backend API**, and my teammates handle the servers/infrastructure and the mobile apps.
+
+- **Video pipeline:** chunked multipart upload → ffmpeg worker transcodes to multi-quality **HLS** → automatic publishing. Encoding and start quality are tuned for a fast first frame on mobile and Safari
+- **Efficient, secure delivery:** free segments stream straight from object storage. Paid videos sit under a private prefix with **signed, re-authorised segment URLs**
+- **Live streaming** from the browser (WebRTC) and OBS (RTMP), with real-time chat protected against identity spoofing by short-lived WebSocket tickets
+- **Security-first architecture:** a Next.js **BFF** so the browser never holds a JWT (httpOnly cookies), refresh-token rotation with request de-duplication, an HMAC-signed media proxy, and rate limiting
+- **Monetisation:** coin wallet, pay-per-video, gifts, points & rewards, creator payouts, admin dashboard
+- **Product breadth:** search, nested comments, notifications, DMs, playlists, creator studio with analytics, i18n (ID / EN / AR with RTL), dark mode, PWA, Playwright E2E tests
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind v4` `NestJS` `PostgreSQL` `Prisma` `Redis` `MinIO` `ffmpeg` `HLS` `WebRTC` `Socket.IO` `Playwright`
+
+### 🚀 Open-source projects
 
 | Project | Description | Stack |
 |---|---|---|
